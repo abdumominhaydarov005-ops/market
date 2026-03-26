@@ -1,0 +1,245 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+body{
+    background-color: rgb(214, 212, 212);
+}
+/* header start */
+
+.header{
+    width: 1140px;
+    padding: 0 15px;
+    height: 500px;
+    border-radius: 15px;
+     margin: 50px auto;
+     background-color: white;
+     position: relative;
+    
+
+}
+.header_boxs{
+    position: absolute;
+    top: 111px;
+    left: 62px;
+     display: flex;
+     flex-direction: column;
+     gap: 25px;
+}
+.header_box_title{
+    width: 312px;
+    font-size: 50px;
+    font-weight: 700;
+    color: #464748;
+}
+.header_box_text{
+    width: 314px;
+    font-weight: 400;
+    font-size: 16px;
+    color: #696868;
+}
+.header_box_btn{
+    width: 211px;
+    height: 33px;
+    background-color: #2a86b1;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 400;
+    color: white;
+}
+/* header end */
+
+
+.main{
+    width: 100%;
+}
+/* marketing start */
+.marketing{
+    width: 1140px;
+    padding: 0 15px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+.marketing_card{
+    width: 225px;
+    height: 338px;
+    border-radius: 15px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.far{
+    margin: 60px 0 70px;
+    color: #3fa5d5;
+} 
+.marketing_card_title{
+    font-size: 20px;
+    font-weight: 700;
+    color: #2a86b1;
+}
+.marketing_card_title1{
+    width: 218px;
+    height: 47px;
+     font-size: 20px;
+    font-weight: 700;
+    color: #2a86b1;
+    text-align: center;
+}
+/* marketing end */
+
+/* info_history start */
+.info{
+    width: 1140px;
+    padding: 0 15px;
+    margin: 50px auto;
+    display: flex;
+    justify-content: space-between;
+}
+.info_history{
+    width: 825px;
+}
+.info_history_title{
+    font-size: 20px;
+    font-weight: 700;
+    color: #686868;
+}
+.info_history_text{
+    font-size: 16px;
+    font-weight: 400;
+    color: #545454;
+    padding: 15px;
+    background-color: white;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+/* info_history end */
+
+/* info_workers start */
+.info_workers{
+width: 255px;
+display: flex;
+flex-direction: column;
+gap: 8px;
+}
+.workers_title{
+    font-size: 20px;
+    font-weight: 700;
+    color: #686868;
+    margin-bottom: 7px;
+}
+.workers_cards{
+    width: 255px;
+    padding: 15px;
+    background-color: white;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+.worker_card_img{
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+}
+.worker_img{
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+}
+.worker_card_title{
+    font-size: 17px;
+    font-weight: 400;
+    color: #323232;
+}
+.worker_card_text{
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 94%;
+}
+/* info_workers end */
+
+/* footer start */
+.footer{
+    width: 100%;
+    height: 140px;
+    background-color: #3fa5d5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.footer_cards{
+    width: 1140px;
+    padding: 0 15px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.footer_logo{
+    font-size: 50px;
+    font-weight: 700;
+    color: white;
+}
+.footer_lists{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    color: white;
+}
+.footer_list_phone{
+font-size: 18px;
+font-weight: 700;
+text-align: end;
+}
+.footer_list_email{
+font-size: 16px;
+font-weight: 400;
+text-align: end;
+}
+/* footer end */
+
+
+/* navbar start */
+.navbar{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100px;
+    background-color: white;
+    height: 100vh;
+    position: fixed;
+    left: 0;
+    top: 0;
+    padding: 15px ;
+    overflow: hidden;
+    transition: 0.5s;
+}
+.navbar:hover{
+    width: 200px;
+}
+.navbar_lists{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 0 15px;
+}
+.navbar_list{
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    color: #939393;
+    font-size: 20px;
+    font-weight: 400;
+    transition: 0.5s;
+}
+.navbar_list:hover{
+    color: #2a86b1;
+}
+/* navbar end */
